@@ -1,0 +1,25 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2401100110ba-cloud/express.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/2401100110ba-cloud/express/issues"
+  },
+  "homepage": "https://github.com/2401100110ba-cloud/express#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "jade": "^1.11.0"
+  }
+}
